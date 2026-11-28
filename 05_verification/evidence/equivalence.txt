@@ -1,0 +1,5 @@
+PASS - LTspice schematic export agrees with the reference deck.
+SHA-256 of the source copies and native export for this run:
+7b5198ef5f3252fe7ecfda85eca6c47d02e37ede140e17ed5916b9359484d7dc  buck_open_loop.asc
+ed82ce9698035182ab56a997e7120443e0c75aec564a90f5f6c1bfd8d32a48e4  buck_open_loop.cir
+fd6586c12a88662284f0f548b843e161c9a24fd766bde1ca53bf8645059c9b32  buck_open_loop.net

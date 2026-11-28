@@ -1,0 +1,13 @@
+/AGENTS.md
+/.venv/
+/build/
+__pycache__/
+*.pyc
+*.raw
+*.log
+*.net
+*.db
+*.op.raw
+*.fft
+*.bak
+*.exe
