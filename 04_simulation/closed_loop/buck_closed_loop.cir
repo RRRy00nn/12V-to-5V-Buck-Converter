@@ -1,0 +1,16 @@
+Closed-loop asynchronous buck converter
+Vin in 0 PWL(0 {line} 8m {line} 8.005m {line+vjump} 11m {line+vjump} 11.005m {line})
+S1 in sw gate 0 HS
+D1 0 sw FW
+L1 sw cs 330u Rser=0 Rpar=1T
+Vsense cs out 0
+Hsense sense 0 Vsense 1
+C1 out 0 47u Rser=0
+Rload out 0 {rbase}
+Xreg out sense inj gate peak_pwm
+.include case.inc
+.include peak_pwm.inc
+.include bench.inc
+.model HS SW(Ron=10m Roff=1G Vt=0.5 Vh=0)
+.model FW D(Ron=20m Roff=100Meg Vfwd=0.30)
+.end

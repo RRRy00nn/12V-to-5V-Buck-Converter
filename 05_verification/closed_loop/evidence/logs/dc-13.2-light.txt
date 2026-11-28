@@ -1,0 +1,27 @@
+LTspice 24.1.9 for Windows
+Circuit: buck_closed_loop.cir
+Start Time: Fri Nov 27 23:25:40 2026
+Options: plotwinsize=0 numdgt=10
+solver = Normal
+Maximum thread count: 32
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 4.898 seconds.
+
+Files loaded:
+buck_closed_loop.cir
+case.inc
+peak_pwm.inc
+bench.inc
+
+vavg: AVG(V(out))=4.99999985098 FROM 0.015 TO 0.016
+vmin: MIN(V(out))=4.99896510429 FROM 0.015 TO 0.016
+vmax: MAX(V(out))=5.00093310186 FROM 0.015 TO 0.016
+vpp: PP(V(out))=0.00196799756833 FROM 0.015 TO 0.016
+ilmin: MIN(I(L1))=-1.00038081795e-07 FROM 0.015 TO 0.016
+ilmax: MAX(I(L1))=0.0624660502931 FROM 0.015 TO 0.016
+ilavg: AVG(I(L1))=0.019999933018 FROM 0.015 TO 0.016
+startup_vmax: MAX(V(out))=5.023346308 FROM 0 TO 0.0079
+startup_ipk: MAX(I(L1))=0.115758640276 FROM 0 TO 0.0079

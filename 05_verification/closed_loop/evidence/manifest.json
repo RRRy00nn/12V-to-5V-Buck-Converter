@@ -1,0 +1,220 @@
+{
+  "cases": {
+    "dc-10.8-light": {
+      "kind": "dc",
+      "line": 10.8,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-10.8-boundary": {
+      "kind": "dc",
+      "line": 10.8,
+      "rbase": 111.11111111111111,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-10.8-full": {
+      "kind": "dc",
+      "line": 10.8,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "step-10.8": {
+      "kind": "step",
+      "line": 10.8,
+      "rbase": 250,
+      "gstep": 0.096,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-10.8-light": {
+      "kind": "loop",
+      "line": 10.8,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0.003,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-10.8-full": {
+      "kind": "loop",
+      "line": 10.8,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0.003,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-12-light": {
+      "kind": "dc",
+      "line": 12.0,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-12-boundary": {
+      "kind": "dc",
+      "line": 12.0,
+      "rbase": 111.11111111111111,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-12-full": {
+      "kind": "dc",
+      "line": 12.0,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "step-12": {
+      "kind": "step",
+      "line": 12.0,
+      "rbase": 250,
+      "gstep": 0.096,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-12-light": {
+      "kind": "loop",
+      "line": 12.0,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0.003,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-12-full": {
+      "kind": "loop",
+      "line": 12.0,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0.003,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-13.2-light": {
+      "kind": "dc",
+      "line": 13.2,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-13.2-boundary": {
+      "kind": "dc",
+      "line": 13.2,
+      "rbase": 111.11111111111111,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "dc-13.2-full": {
+      "kind": "dc",
+      "line": 13.2,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "step-13.2": {
+      "kind": "step",
+      "line": 13.2,
+      "rbase": 250,
+      "gstep": 0.096,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-13.2-light": {
+      "kind": "loop",
+      "line": 13.2,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0.003,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-13.2-full": {
+      "kind": "loop",
+      "line": 13.2,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0.003,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-12-full-half": {
+      "kind": "loop",
+      "line": 12,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0.0015,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "loop-12-light-half": {
+      "kind": "loop",
+      "line": 12,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0.0015,
+      "tmax": 5e-08,
+      "vjump": 0
+    },
+    "step-12-fine": {
+      "kind": "refinement",
+      "line": 12,
+      "rbase": 250,
+      "gstep": 0.096,
+      "ainj": 0,
+      "tmax": 2e-08,
+      "vjump": 0
+    },
+    "line-step-full": {
+      "kind": "line-step",
+      "line": 10.8,
+      "rbase": 10,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 2.4
+    },
+    "line-step-light": {
+      "kind": "line-step",
+      "line": 10.8,
+      "rbase": 250,
+      "gstep": 0,
+      "ainj": 0,
+      "tmax": 5e-08,
+      "vjump": 2.4
+    }
+  },
+  "source_sha256": {
+    "bench.inc": "84c904163651710a9f4b971f802f9a8fdcd86252c0eb638fb189037e61215b96",
+    "buck_closed_loop.asc": "1ac970c1cd040647d7708dc70ad508d2a322d10caeb80085cec460b1bac4e491",
+    "buck_closed_loop.cir": "7dc4dfb07241f6f6d98a77949f0e79d388af11abf3d7953334cfeb028fa8ae24",
+    "case.inc": "0db5aed60b8d32bb4cbb89e30af7631862f333b231e2ce97a72ad2be71e12551",
+    "peak_pwm.asy": "7d8869b2d7904d9112c0303275b84459fef683583b89cd8fae9f7d2a57e5f073",
+    "peak_pwm.inc": "dacbfdc286ee635f162ff64bdf866c7145eabe5f34a0de3611df779a03836a7a"
+  },
+  "schematic_equivalence": true
+}
