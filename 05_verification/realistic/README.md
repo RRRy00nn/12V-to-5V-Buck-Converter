@@ -95,6 +95,8 @@ At 25 °C ambient the highest steady-case temperature estimates were **26.2 °C 
 - **Magnetic loss sensitivity.** Opening the assumed parallel core-loss branch at 12 V full load increased efficiency from 88.82% to **89.17%**. The nominal branch dissipated 11.48 mW. A part-specific AC-loss characterization would reduce this uncertainty.
 - **Integration and timestep.** All **50 loss checks passed**. Halving the 100-cycle measurement window into two 50-cycle windows changed efficiency by at most 0.00050 percentage point. Reducing the maximum step from 50 to 10 ns changed nominal full-load efficiency by less than 0.00001 point and light-load efficiency by 0.0034 point. The largest difference between input-minus-output power and the sum of modeled losses was **3.73 µW** across all 14 unperturbed DC and sensitivity records. [Loss check verdicts](evidence/loss-checks.csv) · [Power ledger](evidence/efficiency.csv)
 
+A separate LTspice run repeated the 20 mA and 500 mA cases at all three input voltages using the archived circuit and device models. Integrating the raw waveforms from 15 to 16 ms reproduced all six efficiencies to the reported 0.01 percentage point. [Six-case repeat measurements](evidence/efficiency-repeat.csv)
+
 ## Reproduce the evidence
 
 Use Windows with LTspice 24 and its installed `standard.mos` and `standard.dio` libraries. The run manifest fingerprints the FDS4435A and 1N5819 model cards. The archived evidence came from LTspice 24.1.9, Python 3.11, NumPy 2.4.6 and Matplotlib 3.10.8. From the project root, use the existing local virtual environment or prepare it with the closed-loop requirements. Each complete run needs about 4.1 GB for the native waveform files.
