@@ -1,0 +1,57 @@
+LTspice 24.1.9 for Windows
+Circuit: buck_closed_loop.cir
+Start Time: Sat Nov 28 00:08:12 2026
+Options: plotwinsize=0 numdgt=10
+solver = Normal
+Maximum thread count: 32
+tnom = 27
+temp = 25
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 13.019 seconds.
+
+Files loaded:
+buck_closed_loop.cir
+case.inc
+peak_pwm.inc
+bench.inc
+losses.inc
+loss_case.inc
+LTspice/lib/cmp/standard.mos
+LTspice/lib/cmp/standard.dio
+
+vavg: AVG(V(out))=4.99796009543 FROM 0.015 TO 0.016
+vmin: MIN(V(out))=4.98602984773 FROM 0.015 TO 0.016
+vmax: MAX(V(out))=5.00745446242 FROM 0.015 TO 0.016
+vpp: PP(V(out))=0.0214246146952 FROM 0.015 TO 0.016
+ilmin: MIN(I(L1))=-0.00409568202464 FROM 0.015 TO 0.016
+ilmax: MAX(I(L1))=0.0747133582584 FROM 0.015 TO 0.016
+ilavg: AVG(I(L1))=0.020024224286 FROM 0.015 TO 0.016
+startup_vmax: MAX(V(out))=5.02280601767 FROM 0 TO 0.0079
+startup_ipk: MAX(I(L1))=0.10875699145 FROM 0 TO 0.0079
+pin: AVG(-V(in)*I(Vin))=0.15480634616 FROM 0.015 TO 0.016
+pout: AVG(V(out)*(I(Rload)+I(Bload)))=0.0999185109802 FROM 0.015 TO 0.016
+pmos: AVG(V(sw,in)*Id(M1)+V(mg,in)*Ig(M1))=0.00636947744824 FROM 0.015 TO 0.016
+pmos_on: AVG(if(V(in,mg)>0.9*V(in),V(sw,in)*Id(M1),0))=7.16280228032e-06 FROM 0.015 TO 0.016
+pgint: AVG(3*Ig(M1)*Ig(M1))=0.00549882335619 FROM 0.015 TO 0.016
+pdio: AVG(-V(sw)*I(D1))=0.00262059020679 FROM 0.015 TO 0.016
+pcu: AVG({rcu}*I(L1)*I(L1))=0.000392403395935 FROM 0.015 TO 0.016
+pcore: AVG(V(sw,cs)*I(Rcore))=0.00666431417464 FROM 0.015 TO 0.016
+pesr: AVG({resr}*I(C1)*I(C1))=1.01713937465e-05 FROM 0.015 TO 0.016
+pleak: AVG(V(out)*I(Rcleak))=0.000234183278287 FROM 0.015 TO 0.016
+pshunt: AVG(V(cs,out)*I(Rsh))=4.04006326106e-05 FROM 0.015 TO 0.016
+parms: AVG(abs(V(in,drv)*I(Sup))+abs(V(drv)*I(Sdn)))=0.0128986333386 FROM 0.015 TO 0.016
+pgext: AVG(V(drv,mg)*I(Rgate))=0.00861471148223 FROM 0.015 TO 0.016
+pdrv_bias: AVG(V(in)*I(Bdriver))=0.00630431019968 FROM 0.015 TO 0.016
+pctrl: AVG(V(in)*I(Icontrol))=0.0107999999999 FROM 0.015 TO 0.016
+idiode_avg: AVG(I(D1))=0.00977232671836 FROM 0.015 TO 0.016
+qgate_iavg: AVG(abs(Ig(M1))/2)=0.00265408541409 FROM 0.015 TO 0.016
+ilrms: RMS(I(L1))=0.0283858496407 FROM 0.015 TO 0.016
+icrms: RMS(I(C1))=0.020170665578 FROM 0.015 TO 0.016
+vds_pk: MAX(abs(V(sw,in)))=11.1173831999 FROM 0 TO 0.016
+vgs_pk: MAX(abs(V(mg,in)))=10.8000160958 FROM 0 TO 0.016
+vr_pk: MAX(V(sw))=10.8059354962 FROM 0 TO 0.016
+id_pk: MAX(abs(Id(M1)))=0.364495608318 FROM 0 TO 0.016
+if_pk: MAX(I(D1))=0.156317314537 FROM 0 TO 0.016
+ig_pk: MAX(abs(Ig(M1)))=0.732141492475 FROM 0 TO 0.016
+il_pk: MAX(abs(I(L1)))=0.10875699145 FROM 0 TO 0.016

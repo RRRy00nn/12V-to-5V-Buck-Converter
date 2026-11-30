@@ -1,8 +1,14 @@
 # 12 V to 5 V asynchronous buck converter
 
-A simulation-only design for a 100 kHz, 2.5 W DC–DC converter. The first verified LTspice run delivered **4.99984 V DC and 2.435 mV peak-to-peak ripple** into 10 Ω at 12 V input. Applying the fixed duty from startup produced an **8.256 V peak** before settling. Closed-loop work awaits review of this baseline. [Open-loop engineering report](05_verification/verification_results.md)
+A simulation-only design for a 100 kHz, 2.5 W DC–DC converter. At 12 V input and 500 mA nominal load, the realistic LTspice model delivers **2.500 W from 2.815 W, or 88.82% efficiency**, against an 80% target. At 20 mA the same circuit reaches **61.02%**. The realistic-model milestone is ready for engineering review. [Efficiency report](05_verification/realistic/README.md) · [Design review](06_design_review/realistic_model_review.md)
 
-![LTspice waveforms showing startup overshoot and three steady-state switching cycles](05_verification/evidence/waveforms.png)
+![Efficiency versus input voltage by load, with a loss breakdown at 12 V](05_verification/realistic/evidence/efficiency.png)
+
+| Milestone | Verification record |
+| --- | --- |
+| Open-loop baseline | The 12 V, 10 Ω case produced 4.99984 V DC and 2.435 mV p-p ripple. Startup peaked at 8.256 V. [Open-loop report](05_verification/verification_results.md) |
+| Closed-loop regulation | Peak-current PWM and 5 ms soft-start reduced the nominal startup peak to 5.011 V and 0.591 A. All 99 checks passed across 23 simulations. [Closed-loop report](05_verification/closed_loop/README.md) |
+| Realistic component losses | Full-load efficiency was 88.20–89.47% across the input range. All 50 loss checks passed. Three of 99 inherited regulation checks flagged the light-load zero-current dwell criterion. The report contains the waveforms and diagnosis. [Realistic-model results and reproduction](05_verification/realistic/README.md) |
 
 | Design record | Contents |
 | --- | --- |
@@ -12,8 +18,10 @@ A simulation-only design for a 100 kHz, 2.5 W DC–DC converter. The first verif
 | [Schematic](04_simulation/buck_open_loop.asc) and [SPICE deck](04_simulation/buck_open_loop.cir) | Electrically equivalent LTspice sources |
 | [Verification](05_verification/verification_results.md) | Measured results, solver diagnostics and evidence |
 | [Design review](06_design_review/design_review.md) | Open-loop findings and the approval boundary |
+| [Compensation](02_architecture/closed_loop_compensation.md) and [closed-loop schematic](04_simulation/closed_loop/buck_closed_loop.asc) | Voltage loop, current-programmed PWM and soft-start |
+| [Realistic schematic](04_simulation/realistic/buck_closed_loop.asc) and [component parameters](04_simulation/realistic/MODELS.md) | Lossy power stage, gate-drive implementation, model sources and assumptions |
 
-## Reproduce the nominal run
+## Reproduce the nominal open-loop run
 
 Run the commands from this directory in Windows PowerShell. On the original workstation the local virtual environment already contains the plotting dependency. For a fresh checkout, prepare a project-local environment once.
 

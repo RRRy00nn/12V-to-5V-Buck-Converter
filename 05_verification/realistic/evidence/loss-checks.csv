@@ -1,0 +1,51 @@
+case,criterion,result
+dc-10.8-light,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-10.8-light,loss budget closes within 1 mW,PASS
+dc-10.8-light,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-10.8-boundary,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-10.8-boundary,loss budget closes within 1 mW,PASS
+dc-10.8-boundary,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-10.8-full,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-10.8-full,loss budget closes within 1 mW,PASS
+dc-10.8-full,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-10.8-full,full-load efficiency >=80%,PASS
+dc-12-light,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-12-light,loss budget closes within 1 mW,PASS
+dc-12-light,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-12-boundary,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-12-boundary,loss budget closes within 1 mW,PASS
+dc-12-boundary,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-12-full,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-12-full,loss budget closes within 1 mW,PASS
+dc-12-full,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-12-full,full-load efficiency >=80%,PASS
+dc-13.2-light,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-13.2-light,loss budget closes within 1 mW,PASS
+dc-13.2-light,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-13.2-boundary,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-13.2-boundary,loss budget closes within 1 mW,PASS
+dc-13.2-boundary,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-13.2-full,source and load power agree with independent RAW integration within 0.5 mW,PASS
+dc-13.2-full,loss budget closes within 1 mW,PASS
+dc-13.2-full,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+dc-13.2-full,full-load efficiency >=80%,PASS
+precision-full,source and load power agree with independent RAW integration within 0.5 mW,PASS
+precision-full,loss budget closes within 1 mW,PASS
+precision-full,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+precision-full,full-load efficiency >=80%,PASS
+hot-full,source and load power agree with independent RAW integration within 0.5 mW,PASS
+hot-full,loss budget closes within 1 mW,PASS
+hot-full,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+hot-full,full-load efficiency >=80%,PASS
+precision-light,source and load power agree with independent RAW integration within 0.5 mW,PASS
+precision-light,loss budget closes within 1 mW,PASS
+precision-light,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+hot-light,source and load power agree with independent RAW integration within 0.5 mW,PASS
+hot-light,loss budget closes within 1 mW,PASS
+hot-light,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+core-bracket,source and load power agree with independent RAW integration within 0.5 mW,PASS
+core-bracket,loss budget closes within 1 mW,PASS
+core-bracket,two complete 50-cycle windows agree within 0.15 percentage point,PASS
+core-bracket,full-load efficiency >=80%,PASS
+light,10 ns and 50 ns runs agree within 0.15 efficiency percentage point,PASS
+full,10 ns and 50 ns runs agree within 0.15 efficiency percentage point,PASS

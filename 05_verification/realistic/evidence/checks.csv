@@ -1,0 +1,100 @@
+case,check,result
+dc-10.8-light,output within 4.75–5.25 V over final millisecond,PASS
+dc-10.8-light,output ripple <=50 mV,PASS
+dc-10.8-light,100 pulses and 100 kHz within 0.1%,PASS
+dc-10.8-light,settled mean and RAW ripple agreement,PASS
+dc-10.8-light,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-10.8-light,expected CCM or DCM,FAIL
+dc-10.8-boundary,output within 4.75–5.25 V over final millisecond,PASS
+dc-10.8-boundary,output ripple <=50 mV,PASS
+dc-10.8-boundary,100 pulses and 100 kHz within 0.1%,PASS
+dc-10.8-boundary,settled mean and RAW ripple agreement,PASS
+dc-10.8-boundary,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-10.8-full,output within 4.75–5.25 V over final millisecond,PASS
+dc-10.8-full,output ripple <=50 mV,PASS
+dc-10.8-full,100 pulses and 100 kHz within 0.1%,PASS
+dc-10.8-full,settled mean and RAW ripple agreement,PASS
+dc-10.8-full,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-10.8-full,expected CCM or DCM,PASS
+step-10.8 apply,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-10.8 apply,load excursion within 4.75–5.25 V,PASS
+step-10.8 release,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-10.8 release,load excursion within 4.75–5.25 V,PASS
+loop-10.8-light,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-10.8-light,adjacent coherent windows agree,PASS
+loop-10.8-light,injection at each tone within 1% of requested amplitude,PASS
+loop-10.8-full,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-10.8-full,adjacent coherent windows agree,PASS
+loop-10.8-full,injection at each tone within 1% of requested amplitude,PASS
+dc-12-light,output within 4.75–5.25 V over final millisecond,PASS
+dc-12-light,output ripple <=50 mV,PASS
+dc-12-light,100 pulses and 100 kHz within 0.1%,PASS
+dc-12-light,settled mean and RAW ripple agreement,PASS
+dc-12-light,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-12-light,expected CCM or DCM,FAIL
+dc-12-boundary,output within 4.75–5.25 V over final millisecond,PASS
+dc-12-boundary,output ripple <=50 mV,PASS
+dc-12-boundary,100 pulses and 100 kHz within 0.1%,PASS
+dc-12-boundary,settled mean and RAW ripple agreement,PASS
+dc-12-boundary,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-12-full,output within 4.75–5.25 V over final millisecond,PASS
+dc-12-full,output ripple <=50 mV,PASS
+dc-12-full,100 pulses and 100 kHz within 0.1%,PASS
+dc-12-full,settled mean and RAW ripple agreement,PASS
+dc-12-full,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-12-full,expected CCM or DCM,PASS
+step-12 apply,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-12 apply,load excursion within 4.75–5.25 V,PASS
+step-12 release,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-12 release,load excursion within 4.75–5.25 V,PASS
+loop-12-light,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-12-light,adjacent coherent windows agree,PASS
+loop-12-light,injection at each tone within 1% of requested amplitude,PASS
+loop-12-full,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-12-full,adjacent coherent windows agree,PASS
+loop-12-full,injection at each tone within 1% of requested amplitude,PASS
+dc-13.2-light,output within 4.75–5.25 V over final millisecond,PASS
+dc-13.2-light,output ripple <=50 mV,PASS
+dc-13.2-light,100 pulses and 100 kHz within 0.1%,PASS
+dc-13.2-light,settled mean and RAW ripple agreement,PASS
+dc-13.2-light,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-13.2-light,expected CCM or DCM,FAIL
+dc-13.2-boundary,output within 4.75–5.25 V over final millisecond,PASS
+dc-13.2-boundary,output ripple <=50 mV,PASS
+dc-13.2-boundary,100 pulses and 100 kHz within 0.1%,PASS
+dc-13.2-boundary,settled mean and RAW ripple agreement,PASS
+dc-13.2-boundary,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-13.2-full,output within 4.75–5.25 V over final millisecond,PASS
+dc-13.2-full,output ripple <=50 mV,PASS
+dc-13.2-full,100 pulses and 100 kHz within 0.1%,PASS
+dc-13.2-full,settled mean and RAW ripple agreement,PASS
+dc-13.2-full,"startup <=5.25 V, <=0.80 A and settled by 7.5 ms",PASS
+dc-13.2-full,expected CCM or DCM,PASS
+step-13.2 apply,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-13.2 apply,load excursion within 4.75–5.25 V,PASS
+step-13.2 release,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-13.2 release,load excursion within 4.75–5.25 V,PASS
+loop-13.2-light,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-13.2-light,adjacent coherent windows agree,PASS
+loop-13.2-light,injection at each tone within 1% of requested amplitude,PASS
+loop-13.2-full,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-13.2-full,adjacent coherent windows agree,PASS
+loop-13.2-full,injection at each tone within 1% of requested amplitude,PASS
+loop-12-full-half,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-12-full-half,adjacent coherent windows agree,PASS
+loop-12-full-half,injection at each tone within 1% of requested amplitude,PASS
+loop-12-light-half,bracketed crossover below 12.5 kHz and estimated margin >=45 deg,PASS
+loop-12-light-half,adjacent coherent windows agree,PASS
+loop-12-light-half,injection at each tone within 1% of requested amplitude,PASS
+step-12-fine apply,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-12-fine apply,load excursion within 4.75–5.25 V,PASS
+step-12-fine release,recovery to 5 V +/-1% within 2 ms and peak <=0.80 A,PASS
+step-12-fine release,load excursion within 4.75–5.25 V,PASS
+line-step-full rise,input reaches plateau and output stays within +/-5%,PASS
+line-step-full fall,input reaches plateau and output stays within +/-5%,PASS
+line-step-light rise,input reaches plateau and output stays within +/-5%,PASS
+line-step-light fall,input reaches plateau and output stays within +/-5%,PASS
+12 V light,half-amplitude crossover within 10% and margin within 5 deg,PASS
+12 V full,half-amplitude crossover within 10% and margin within 5 deg,PASS
+12 V apply,20 ns refinement within 10 mV extrema and 25 us recovery,PASS
+12 V release,20 ns refinement within 10 mV extrema and 25 us recovery,PASS
